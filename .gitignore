@@ -1,25 +1,11 @@
-Fichiers d'historique, de données et d'environnement de RStudio
-
 .Rhistory
 .RData
 .Rproj.user/
 .Renviron
-
-Fichiers temporaires de R
-
 *.Rtmp
-
-Fichiers de packages R
-
 *.Rcheck/
 *.tar.gz
-
-Fichiers de cache (par exemple, Knitr, Shiny)
-
 *_cache/
-/cache/
+cache/
 .Rbuildignore
-
-Fichiers macOS
-
 .DS_Store
