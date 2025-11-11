@@ -1,7 +1,5 @@
 # Rapport de Recherche : Consommation de Vidéos Courtes et Stress Auto-Perçu
 
-> _Running head: VIDÉOS COURTES ET STRESS_
-
 ## Page de Titre
 
 **Titre complet:**
