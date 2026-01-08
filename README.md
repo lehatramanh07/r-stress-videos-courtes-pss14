@@ -1,6 +1,6 @@
 # 📱 Étude Corrélationnelle : Vidéos Courtes & Stress Auto-Perçu
 
-![R](https://img.shields.io/badge/Analyse-R-blue) ![Statistiques](https://img.shields.io/badge/Stats-Spearman-yellow) ![Psychology](https://img.shields.io/badge/Discipline-Psychologie-red) ![Données](https://img.shields.io/badge/Donn%C3%A9es-Nettoy%C3%A9es-green)
+![Analyse](https://img.shields.io/badge/Analyse-Corrélationnelle-blue) ![Stats](https://img.shields.io/badge/Stats-Non--Paramétriques-yellow) ![Outil](https://img.shields.io/badge/Outil-Psychométrie-red) ![Traitement](https://img.shields.io/badge/Traitement-Données_Complexes-green)
 
 ## 📌 Présentation du Projet
 
