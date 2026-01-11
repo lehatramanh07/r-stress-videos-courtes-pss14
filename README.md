@@ -38,7 +38,7 @@ Cette recherche explore le lien entre la consommation quotidienne de vidéos cou
 
 ### 3. Limites Méthodologiques
 * **Biais d'échantillonnage :** L'échantillon présente un déséquilibre de genre sévère avec **84,6% de femmes** (44 femmes contre 8 hommes).
-* Ce biais limite la validité externe và ngăn chặn khả năng tổng quát hóa kết quả cho toàn bộ sinh viên.
+* Ce biais limite la validité externe et empêche la généralisation des résultats à l’ensemble des étudiants.
 
 ---
 
