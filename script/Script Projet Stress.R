@@ -30,7 +30,11 @@
 
 # Importation du fichier CSV (préalablement nettoyé manuellement)
 # Note : 'sep = ","' est nécessaire car read.delim() attend une tabulation par défaut.
-data_full <- read.delim("RESULTATS QUESTIONNAIRE.csv", sep = ",")
+# Le script s'exécute depuis la racine du dépôt (dossier contenant data/).
+# Les données réelles ne sont pas publiées (confidentialité des participants) :
+# data/donnees_simulees.csv a la même structure mais des valeurs aléatoires,
+# les résultats obtenus diffèrent donc de ceux du rapport.
+data_full <- read.delim("data/donnees_simulees.csv", sep = ",")
 
 # Sélectionner uniquement les colonnes 11 à 30 (variables principales)
 # Cela exclut les données de soumission (heure, SID, etc.)
@@ -64,7 +68,7 @@ names(data_final) <- noms_nets
 names(data_final)
 
 # Dé-commentez pour ouvrir l'aperçu
-View(data_final) 
+# View(data_final)
 
 # ----------------------------------------------------------------
 # STEP 2.2 : NETTOYAGE ET FILTRAGE DE LA VARIABLE ÂGE
