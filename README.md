@@ -47,9 +47,9 @@ Cette recherche explore le lien entre la consommation quotidienne de vidéos cou
 
 ## 📂 Structure du Repository
 
-* `data/` : Contient le fichier de données nettoyé au format CSV.
-* `Script/` : Code source R pour le traitement et les analyses statistiques.
-* `Rapport_de_Recherche.pdf` : Rapport complet détaillant le cadre théorique et l'analyse critique.
+* `data/` : Réponses au questionnaire (export anonymisé, formats CSV et ODS).
+* `script/` : Code source R (`Script Projet Stress.R`) pour le traitement et les analyses statistiques.
+* `doc/` : Rapport complet (`project2_analyse_stress_videos.pdf`) détaillant le cadre théorique et l'analyse critique.
 
 ---
 
